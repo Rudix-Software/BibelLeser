@@ -1,0 +1,60 @@
+Bible data
+==========
+Luther Bible, 1912 revision. German. 66 canonical books; no Apocrypha.
+The source XML states: "We believe that this Bible is found in the Public Domain."
+Publisher recorded in source: FREE BIBLE SOFTWARE GROUP.
+Encoder: ZefToOsis 1.0.0. Source date: 2009-01-20.
+Repository: https://github.com/seven1m/open-bibles
+Downloaded source:
+https://raw.githubusercontent.com/seven1m/open-bibles/master/deu-luther1912.osis.xml
+Only XML markup and redundant whitespace were removed. Book display names
+were mapped to German names. Verse wording was not modernized.
+This is Luther 1912, not the copyrighted Luther 1984 or 2017 editions.
+Independent edition information:
+https://www.crosswire.org/sword/modules/ModInfo.jsp?beta=true&modName=GerLut1912
+https://ebible.org/bible/details.php?id=deu1912
+
+English Bible data
+==================
+Bible in Basic English (BBE), translated by Samuel Henry Hooke.
+The complete translation first appeared in 1949. The supplied electronic
+text is the 1949/1964 edition, rather than an exact 1953 edition.
+Source provider: eBible.org. Listed by the provider as Public Domain.
+Translation details and provider's rights statement:
+https://ebible.org/find/details.php?id=engBBE
+Downloaded archive:
+https://ebible.org/Scriptures/engBBE_vpl.zip
+Source file within archive: engBBE_vpl.txt
+Edition identification:
+https://www.crosswire.org/sword/copyright/ModInfoCopyright.jsp?modName=BBE
+The provider describes the electronic text as derived from a 1965 Cambridge
+printing distributed in the USA without a copyright notice.
+Conversion retains verse wording and maps reference codes to English book
+names. Layout, notes and noncanonical headings were already absent from
+the source VPL archive. Includes 66 books and 31,102 verses.
+The program's interface follows the selected Bible: German or English.
+
+Afrikaans Bible data
+====================
+Getroue Afrikaanse Bybel (GAB), draft / konsep, 2026.
+Copyright (c) Getroue Afrikaanse Bybel 2026.
+https://getroueafrikaansebybel.com/
+CC BY-NC-ND 4.0; personal, non-commercial sharing of unchanged text with
+attribution. See GAB-ATTRIBUTION.txt and GAB-LICENSE.txt for full details.
+Snapshot: 17 November 2026. Complete Afrikaans verse text: 66 books,
+1,189 chapters, 31,102 verses. Each converted verse was checked for exact
+equality with the published source string. The text was not rewritten.
+
+Compiler
+========
+FreeBASIC 1.10.1, official project:
+https://www.freebasic.net/
+https://sourceforge.net/projects/fbc/files/FreeBASIC-1.10.1/Binaries-Windows/
+The compiler is a separate third-party development tool, not part of this package.
+
+Program source and supporting scripts
+====================================
+Copyright (c) 2026. Permission is granted, free of charge, to use, copy,
+modify, publish, distribute, sublicense and/or sell this software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+Bible translations added later retain their own respective rights.

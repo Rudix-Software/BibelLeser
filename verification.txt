@@ -1,0 +1,6 @@
+Books:  66
+Chapters:  1189
+Verses traversed:  31171
+Reference lookups checked: 4
+Failures:  0
+This checks data and native controls, not spoken NVDA output.

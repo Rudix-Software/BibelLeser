@@ -1,0 +1,36 @@
+Getroue Afrikaanse Bybel (GAB) - konsep / draft
+================================================
+Copyright (c) Getroue Afrikaanse Bybel 2026.
+Source and project: https://getroueafrikaansebybel.com/
+Snapshot downloaded: 17 November 2026.
+
+The project describes GAB as a new, independent Afrikaans translation based
+on the 1769 Cambridge King James Bible. It is displayed as a draft / konsep.
+This is not the Afrikaans 1933/1953 or 1983 translation.
+
+The project publishes its Afrikaans text under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International licence:
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+The complete licence is included in GAB-LICENSE.txt.
+
+The text may be read and shared for personal, non-commercial use, provided
+it remains unchanged and the source is acknowledged. Altered versions may
+not be distributed. The project's terms also prohibit selling or publishing
+altered or distorted versions without written permission.
+The project does not endorse this reader.
+
+This reader's copy preserves every Afrikaans verse string exactly as found
+in the public GAB JSON data files. Only the storage format was converted to
+UTF-8 TSV; verse numbering and book names are retained. Search accepts
+accent-free input without changing the displayed names or Bible wording.
+The parallel English text, cross-references, styling and editorial metadata
+are not included in the Afrikaans verse-text file.
+
+Public source index:
+https://getroueafrikaansebybel.com/data/index.json
+Book files:
+https://getroueafrikaansebybel.com/data/books/{book-id}.json
+Includes 66 books, 1,189 chapters, and 31,102 verses.
+
+The GAB licence covers the GAB text, not the reader's program source.
+The program source licence does not grant additional rights to GAB text.
